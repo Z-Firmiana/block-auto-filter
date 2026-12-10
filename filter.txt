@@ -1,8 +1,8 @@
 ! Title: fake filters - Badware risks
 ! Description: Auto generated from deepformat.top/yh/fake.txt
-! Version: 1.0.0.1796810782
+! Version: 1.0.0.1796869986
 ! Homepage: https://github.com/Z-Firmiana/block-auto-filter
-! Last modified: 2026-12-09T10:06:22.175297Z
+! Last modified: 2026-12-10T02:33:06.195956Z
 ! Compiled by GitHub Actions
 !
 ||01kqg-aw2.baijia.cfd^
